@@ -1,0 +1,5 @@
+.DS_Store
+Thumbs.db
+# copied in by the build from the infra repo
+/wrangler.jsonc
+/public/_headers

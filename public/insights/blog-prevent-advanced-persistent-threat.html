@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script id="cookieyes" data-cfasync="false" type="text/javascript" src="https://cdn-cookieyes.com/client_data/3b71c4659c3e7c8aa96e5fdc9f7ea64c/script.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to Prevent Advanced Persistent Threats with Specialized Detection</title>
+<meta name="description" content="Learn how advanced persistent threat attacks can be an ongoing risk for a business, and how humans are needed to detect hiding intruders.">
+<link rel="canonical" href="https://dotsecurity.com/insights/blog-prevent-advanced-persistent-threat">
+<meta property="og:type" content="website"><meta property="og:site_name" content="DOT Security"><meta property="og:title" content="How to Prevent Advanced Persistent Threats with Specialized Detection"><meta property="og:description" content="Learn how advanced persistent threat attacks can be an ongoing risk for a business, and how humans are needed to detect hiding intruders."><meta property="og:url" content="https://dotsecurity.com/insights/blog-prevent-advanced-persistent-threat"><meta property="og:image" content="https://res.cloudinary.com/dlpitjizv/image/upload/v1658447710/20222107_How_to_Prevent_Advanced_Persistent_Threats_with_Specialized_Detection_hero_413029d2c2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=KoHo:ital,wght@0,200;0,300;0,400;0,500;0,600;1,300&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Prevent Advanced Persistent Threats with Specialized Detection", "description": "Learn how advanced persistent threat attacks can be an ongoing risk for a business, and how humans are needed to detect hiding intruders.", "datePublished": "2024-03-12", "image": "https://res.cloudinary.com/dlpitjizv/image/upload/v1658447710/20222107_How_to_Prevent_Advanced_Persistent_Threats_with_Specialized_Detection_hero_413029d2c2.jpg", "mainEntityOfPage": "https://dotsecurity.com/insights/blog-prevent-advanced-persistent-threat", "author": {"@type": "Organization", "name": "DOT Security"}, "publisher": {"@type": "Organization", "name": "DOT Security", "logo": {"@type": "ImageObject", "url": "https://dotsecurity.com/logo.svg"}}}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" data-menu="closed">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="DOT Security home"><svg viewBox="0 0 223 43" role="img" aria-label="DOT Security"><path fill="#1232F5" fill-rule="evenodd" d="M23.5,6c2.6,0,4.7-0.8,4.7-1.8s-2.1-1.8-4.7-1.8c-2.6,0-4.7,0.8-4.7,1.8S20.9,6,23.5,6L23.5,6z M47,5.8L46.4,12l-22.9,9.7L0.6,12L0,5.8L23.5,0L47,5.8z M45.1,24.6l-21.6,11l-21.6-11l0.6,6.5l21,11.9l21-11.9L45.1,24.6z M45.5,21.4l-22,10.5l-22-10.5l-0.6-6.3l22.6,10.2l22.6-10.2L45.5,21.4z"/><path fill="#1232F5" fill-rule="evenodd" d="M93.4,19.9c0-0.8-0.1-1.6-0.4-2.3c-0.3-0.7-0.6-1.3-1.1-1.8c-0.5-0.5-1-0.9-1.7-1.2c-0.7-0.3-1.4-0.4-2.2-0.4s-1.5,0.1-2.2,0.4c-0.7,0.3-1.2,0.7-1.7,1.2c-0.5,0.5-0.9,1.1-1.1,1.8c-0.3,0.7-0.4,1.5-0.4,2.3c0,0.9,0.1,1.6,0.4,2.4c0.3,0.7,0.6,1.3,1.1,1.9c0.5,0.5,1,0.9,1.7,1.2c0.7,0.3,1.4,0.4,2.2,0.4s1.5-0.1,2.2-0.4c0.7-0.3,1.2-0.7,1.7-1.2c0.5-0.5,0.9-1.1,1.1-1.9C93.3,21.6,93.4,20.8,93.4,19.9L93.4,19.9z M98.3,19.9c0,1.5-0.3,2.9-0.8,4.1c-0.5,1.2-1.2,2.3-2.2,3.2c-0.9,0.9-2,1.6-3.3,2.1c-1.3,0.5-2.6,0.7-4.1,0.7c-1.5,0-2.9-0.2-4.1-0.7c-1.3-0.5-2.4-1.2-3.3-2.1c-0.9-0.9-1.6-1.9-2.2-3.2c-0.5-1.2-0.8-2.6-0.8-4.1c0-1.5,0.3-2.9,0.8-4.1c0.5-1.2,1.2-2.3,2.2-3.1c0.9-0.9,2-1.5,3.3-2c1.3-0.5,2.6-0.7,4.1-0.7c1.5,0,2.9,0.2,4.1,0.7c1.3,0.5,2.4,1.1,3.3,2c0.9,0.9,1.6,1.9,2.2,3.1C98,17,98.3,18.4,98.3,19.9L98.3,19.9z M108.6,14.4v15.1h-4.6V14.4h-5.4v-3.9H114v3.9H108.6z M72.4,22.6c-0.3,0.7-0.8,1.3-1.4,1.7c-0.6,0.4-1.3,0.7-2,0.9c-0.8,0.2-1.6,0.3-2.4,0.3h-2.2V14.4h2.3c0.8,0,1.6,0.1,2.3,0.3c0.7,0.2,1.4,0.5,2,0.9c0.6,0.4,1,1,1.4,1.7c0.3,0.7,0.5,1.6,0.5,2.7C72.9,21,72.8,21.9,72.4,22.6L72.4,22.6z M75.7,19.9c0-1.8,0.3-3.4,0.9-4.8c-0.6-1.1-1.3-1.9-2.3-2.6c-1-0.7-2.2-1.2-3.5-1.6c-1.3-0.3-2.6-0.5-4-0.5H60v19h7.1c1.3,0,2.6-0.2,3.9-0.5c1.3-0.4,2.4-0.9,3.4-1.7c0.9-0.7,1.6-1.5,2.2-2.6C76,23.2,75.7,21.6,75.7,19.9L75.7,19.9z"/><path fill="#141827" fill-rule="evenodd" d="M195.3,11.2c-0.9,0-1.6,0.7-1.6,1.6c0,0.9,0.7,1.6,1.6,1.6s1.6-0.7,1.6-1.6C196.9,11.9,196.1,11.2,195.3,11.2L195.3,11.2z M206.2,29.9c0.6,0,1,0,1.5-0.1l1.4-2.6h-2.2c-1.4,0-2.2-0.9-2.2-2.3v-5.5h3v-2.6h-3V13h-3.1v3.8h-2.4v2.6h2.3V25C201.5,28.2,203.1,29.9,206.2,29.9L206.2,29.9z M124.6,28.9c0.2,0.1,0.4,0.2,0.6,0.2c1.3,0.5,3,0.8,4.7,0.8c4.7,0,7.4-2.2,7.4-5.8c0-1.5-0.4-2.6-1.2-3.5l0,0c-1-1-2.8-1.7-5.5-2c-2.6-0.3-4-0.7-4-2.2c0-1.5,1.4-2.4,3.7-2.4c1.8,0,3.5,0.4,4.8,1.2c0.3,0.2,0.4,0.2,0.6,0.3l1.3-2.9c-0.2-0.2-0.7-0.5-1.3-0.7l0,0c-0.2-0.1-0.4-0.2-0.6-0.2c-1.3-0.5-3-0.8-4.7-0.8c-4.7,0-7.4,2.2-7.4,5.8c0,1.5,0.4,2.6,1.2,3.5c1,1.1,2.8,1.7,5.5,2c2.6,0.3,4,0.7,4,2.2c0,1.5-1.4,2.4-3.7,2.4c-1.8,0-3.5-0.4-4.8-1.2c-0.3-0.2-0.4-0.2-0.6-0.3l-1.3,2.9C123.5,28.3,124,28.6,124.6,28.9L124.6,28.9z M190,19.5c0.2,0,0.3,0,0.5,0l1.4-2.7c-0.4-0.2-1-0.3-1.6-0.3c-1.5,0-2.7,0.5-3.4,1.6l-0.5,0.8v-2h-3.2v12.8h3.2v-5.5C186.4,21,187.5,19.5,190,19.5L190,19.5z M161.9,16.5c-4.2,0-7.1,2.7-7.1,6.7c0,4,2.8,6.7,7.1,6.7c1.7,0,2.9-0.3,3.8-0.8l-1.3-2.4c-0.6,0.3-1.4,0.4-2.2,0.4c-2.6,0-4.3-1.6-4.3-4s1.7-4,4.3-4c0.8,0,1.5,0.1,2.2,0.4l1.3-2.3C164.8,16.8,163.6,16.5,161.9,16.5L161.9,16.5z M150,22.2l-0.1-0.3c-0.3-1.7-1.6-2.7-3.6-2.7c-1.8,0-3.3,1-3.7,2.7l-0.1,0.4H150z M152.7,24.3h-10.1l0.1,0.4c0.6,1.7,2.3,2.6,4.6,2.6c1.2,0,2.4-0.2,3.3-0.6l1.2,2.2c-1.1,0.7-2.8,1.1-4.7,1.1c-4.6,0-7.8-2.7-7.8-6.7c0-3.9,2.8-6.7,6.8-6.7c4,0,6.5,2.3,6.5,6.1V24.3z M172.9,29.9c1.5,0,2.7-0.5,3.6-1.5l0.5-0.6v1.8h3.2V16.8h-3.2v6.8c0,2.2-1.1,3.5-3.1,3.5c-1.8,0-2.8-1.2-2.8-3.2v-7.2h-3.2v7.6C167.9,27.9,169.7,29.9,172.9,29.9L172.9,29.9z M219.8,16.8l-3.1,8.8h-0.5l-3.2-8.8h-3.4l5.1,12.7l-2.4,5.5h3.2l7.5-18.2H219.8z M193.7,29.6h3.2V16.8h-3.2V29.6z"/></svg></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <div class="dd" data-open="false">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Services <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="mega"><div><h4>Assessment &amp; Validation Services</h4><ul><li><a href="/services/risk-audit">Risk Audit<small>Black-box adversary simulation</small></a></li><li><a href="/services/grey-box-security-review">Grey-Box Security Review<small>Credential-informed internal review</small></a></li><li><a href="/services/gap-analysis">Gap Analysis<small>Compliance readiness for CMMC and more</small></a></li><li><a href="/services/cyber-maturity-assessment">Cyber Maturity Assessment<small>Maturity scoring on CIS Controls</small></a></li></ul><div style="height:14px"></div><h4>Security Operations Center Services</h4><ul><li><a href="/services/managed-xdr">Managed XDR (MXDR)<small>24/7 SOC-backed detection</small></a></li><li><a href="/services/network-detection-response">Network Detection &amp; Response<small>Visibility endpoint tools miss</small></a></li><li class="mega-note"><a href="/services#soc">+ Security software &amp; tooling<small>Licensing and hardware, part of every program</small></a></li></ul></div><div><h4>Offensive Security Services</h4><ul><li><a href="/services/managed-exploitability-service">Managed Exploitability Service<small>Recurring pen testing, run by our team</small></a></li><li><a href="/services/managed-vulnerability-scanning">Managed Vulnerability Scanning<small>Monthly authenticated scans</small></a></li></ul><div style="height:14px"></div><h4>Consulting &amp; Advisory</h4><ul><li><a href="/services/mxdr-strategic-advisory">MXDR Strategic Advisory<small>Quarterly vCISO-led reviews</small></a></li><li><a href="/services/vciso">Virtual CISO (vCISO)<small>Security leadership on demand</small></a></li></ul></div><div><h4>Compliance Services</h4><ul><li><a href="/services/compliance-services-cmmc">Compliance Services (CMMC)<small>Managed CMMC with a dedicated vCM</small></a></li></ul><div style="height:14px"></div><h4>Incident Response Services</h4><ul><li><a href="/services/soc-incident-response">SOC Incident Response<small>Expert help during active incidents</small></a></li><li><a href="/services/vciso-incident-response">vCISO Incident Response<small>Executive leadership during incidents</small></a></li></ul></div>
+          <div class="mega-foot"><span>Not sure where to start? Most programs begin with an assessment.</span><a class="link-arrow" href="/services">View all services</a></div>
+        </div>
+      </div>
+      <a href="/soc">Our SOC</a>
+      <a href="/why-dot">Why DOT</a>
+      <a href="/insights" aria-current="page">Insights</a>
+      <a href="/partners#form">Partners</a>
+      <div class="mobile-ctas"><a class="btn btn-primary" href="/contact#form" data-cta="nav-talk">Talk to an expert</a></div>
+    </nav>
+    <div class="header-ctas">
+      <a class="btn btn-primary btn-sm" href="/contact#form" data-cta="nav-talk">Talk to an expert</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap" style="max-width:800px">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/insights">Insights</a></nav>
+  <div class="meta" style="display:flex;gap:10px;flex-wrap:wrap"><span class="tag-pill" style="background:rgba(255,255,255,.1);color:var(--green)">Blog</span></div>
+  <h1 style="font-size:clamp(34px,4.6vw,56px);max-width:none">How to Prevent Advanced Persistent Threats with Specialized Detection</h1>
+  <p class="lede">Learn how advanced persistent threat attacks can be an ongoing risk for a business, and how humans are needed to detect hiding intruders.</p>
+  <div class="byline"><span>By the DOT Security team</span><span>·</span><span>March 12, 2024</span><span>·</span><span>7 minute read</span></div>
+</div></section>
+<section class="band"><div class="wrap"><article class="article">
+<img src="https://res.cloudinary.com/dlpitjizv/image/upload/v1658447710/20222107_How_to_Prevent_Advanced_Persistent_Threats_with_Specialized_Detection_hero_413029d2c2.jpg" alt="A security agent scans luggage looking for dangerous items. | How to prevent advanced persistent threats with specialized detection" width="1200" height="630">
+<p>Advanced Persistent Threats (APTs) are sophisticated and prolonged cyberattacks launched by highly skilled adversaries, often state-sponsored or organized crime groups, with the intent to stealthily breach a target's network, maintain long-term access, and siphon sensitive information without detection.</p>
+<p>Cyberattacks have become extremely sophisticated, leaving many organizations wondering how to prevent things like advanced persistent threat attacks that can be difficult to detect and in turn, remediate.</p>
+<p>They may dwell in a network for days or even months, using advanced, next-generation hacking techniques.</p>
+<p>As such, specialized persistence detection uses a powerful combination of sophisticated defense technology and human expertise to combat hackers leveraging ATP attacks.</p>
+<p><b>These hunters look for anomalies across the network, suspicious behavior, and unusual data patterns, then respond to neutralize threats and mitigate damage.</b></p>
+<p>The following sections walk through the different steps of an advanced persistent threat attack and which tools you can use to prevent one.</p>
+<p><b>Modern businesses need modern cybersecurity solutions to protect their network and the data that’s stored within. Find out how your cybersecurity posture measures up in DOT Security’s <a href="/insights/checklist-cybersecurity-checklist-how-covered-is-your-business">Cybersecurity Checklist: How Covered Is Your Business?</a></b></p>
+<h2>What is an Advanced Persistent Threat (APT)?</h2>
+<p>To reiterate, an advanced persistent threat attack is a long-term cyberattack in which a hacker or bad actor gains access to a network and continuously hides and siphons data while remaining undetected.</p>
+<p>These intruders bypass traditional preventative measures such as anti-malware and firewalls. They dwell in a network for days or even months, using sophisticated hacking techniques to analyze the environment, move laterally, and look for the desired information.</p>
+<p>Attackers often leave multiple back doors open, so that they can maintain access despite interruptions such as restarts or changed credentials. This is why these attacks are advanced and persistent.</p>
+<p>Keep in mind that due to the nature of APTs, it is not possible to completely prevent all threats. Just like despite having a fire alarm, an escape program, and a local fire station, a fire can happen, the human element of APT attacks also makes them unpredictable.</p>
+<h2>Reasons Behind Advanced Persistent Threats (APT)</h2>
+<p>The main purpose of APT attacks is monetary gain.</p>
+<p>APT attacks affect mainly larger organizations and businesses because targeting individuals often leads to wasted resources and no monetary gains for cybercriminals.</p>
+<p>A more lucrative method is infiltrating and moving across a business network because the more information stolen and the greater the number of machines affected, the more likely bad actors are to receive payment.</p>
+<p>Targeting intellectual property, regulated data, or customer personal data gives cybercriminals stronger methods to bargain for payment.</p>
+<h2>The Anatomy of Advanced Persistent Threats</h2>
+<p>There is a process for how criminals execute APT attacks. From intrusion to exploitation, the graph below summarizes the <a href="https://attack.mitre.org/">MITRE ATT&amp;CK Framework</a> to some of its most salient parts, <b>beginning with Reconnaissance and ending with Impact.</b></p>
+<p><img src="https://res.cloudinary.com/dlpitjizv/image/upload/v1658761580/20222107_How_to_Prevent_Advanced_Persistent_Threats_with_Specialized_Detection_data_1_2_4c289b6681.jpg" alt="A cyber criminal's journey: RECONNAISSANCE, INITIAL ACCESS, PERSISTENCE, EVASION, DISCOVERY, IMPACT | How to Prevent Advanced Persistent Threats" loading="lazy"></p>
+<p>Read on below to see how specialized persistence detection acts during the <b>Persistence</b> stage to discover and neutralize attackers.</p>
+<h2>How to Prevent Advanced Persistent Threat Attacks</h2>
+<p>There are measures you can take to protect your business’s valuable data and prevent advanced persistent threats. At a foundational level, any organization should begin by implementing the <a href="https://www.nist.gov/cyberframework">National Institute of Standards and Technology (NIST) Cybersecurity Framework</a>.</p>
+<p>In short, the NIST cybersecurity network asks you to <b>identify, protect, detect, respond, and recover</b> your assets. Let’s take a look at each of these steps.</p>
+<h3>1. Identify</h3>
+<p><i>“The data, personnel, devices, systems, and facilities that enable the organization to achieve business purposes are identified and managed consistent with their relative importance to organizational objectives and the organization’s risk strategy.”</i> 
+<i>-NIST CSF</i></p>
+<p>The identify stage is two-fold:</p>
+<ol><li>You cannot protect the assets that you have not identified. Take stock of the important assets of your company, such as devices, data, accounts, applications, and vendors.</li><li>Your organization will also need to identify risks, vulnerabilities, and any compliance standards they need to follow.</li></ol>
+<p><b>By doing both of these things,  you can focus your resources on protecting what’s valuable</b> and not waste them on safeguarding every single asset.</p>
+<p>### 2. Protect</p>
+<p>The function of protect is to set up defenses around the assets you have identified above. For this, you will need identity and access management, employee cybersecurity training, applying protective technologies, maintenance, and data security.</p>
+<p>Some basic tools to achieve protection are firewalls, antivirus software, installing patches and upgrades, email security, and data encryption.</p>
+<p>Consider also implementing security around your physical access, such as managing key access in your building and securing any physical devices to prevent hacking or theft.</p>
+<p>### 3. Detect</p>
+<p><i>“Develop and implement appropriate activities to identify the occurrence of a cybersecurity event.”</i> 
+<i>- NIST CSF</i></p>
+<p>This step demands alertness to timely note and identify a cybersecurity event. A cybersecurity event is not necessarily an attack, but it refers to <b>any event that may have an impact on an organization’s operations.</b></p>
+<p>For example, noting failed login attempts, new account creation, new endpoints or software, etc. These events could alert you to an attempted cyberattack so that you can take the appropriate action.</p>
+<p>### 4. Respond</p>
+<p><i>“The Respond Function supports the ability to contain the impact of a potential cybersecurity incident.”</i> 
+<i>- NIST CSF</i></p>
+<p>This step attempts to contain the damage from a cyberattack as much as possible. It involves response planning, communication, mitigation, and improvement.</p>
+<p><b>Ensuring your security team members know their roles</b> in resolving a cyberattack allows the response step to be done efficiently. Also if an incident happens, looking back and studying it can help your cybersecurity team respond more effectively in the future.</p>
+<p>### 5. Recover</p>
+<p><i>“Develop and implement appropriate activities to maintain plans for resilience and to restore any capabilities or services that were impaired due to a cybersecurity incident.”</i> 
+<i>- NIST CSF</i></p>
+<p>Does your business have backups for important assets and data? These are paramount in case of data theft since the criminals would have less to leverage against you. Establish also a <b>priority hierarchy for data, devices, and accounts in case recovery is necessary.</b></p>
+<p>Ongoing backup tests and cybersecurity exercises to prepare your team for a cyberattack should also be performed.</p>
+<p>## Specialized Persistence Detection</p>
+<p>As you can see, hackers use sophisticated, covert, and persistent techniques to breach into a network.</p>
+<p>Traditional prevention software can identify and protect against known malware, however, <b>when people are involved, the best response is, understandably, a team of human threat hunters.</b></p>
+<p><b>Human threat hunters can detect anomalies that a computer might let through.</b> To illustrate this, imagine hackers masking malware to look like an accepted file. To anti-malware software, the file would have the characteristics, size, and even content of a usual safe file.</p>
+<p>However, when you add the human factor, people would be able to see the anomalies that would otherwise make it through into a network.</p>
+<p>Of course, it is necessary to rely in prevention software, but once an intrusion has taken place, it is up to humans to offensively hunt and intercept any bad actors lurking in the background.</p>
+<p>Specialized persistence detection uses a team of cybersecurity personnel who analyze and look for things out of the ordinary to detect an intrusion and alert users.</p>
+<p>If a break in is detected, specialized persistence detection gives users an alert and report of the activity, also an easy-to-use “Remediation” and “Approve” buttons to quickly act to remediate threats before assets are exploited.</p>
+<h2>Wrapping Up on Advanced Persistent Threat Defense</h2>
+<p>Advanced persistent threat attacks are complex and long-term cyberattacks in which a hacker enters and lurks in a network to learn about its environment, establish a foothold, and execute criminal activity.</p>
+<p>To prevent APT attacks, use the NIST cybersecurity framework and develop a program which takes into account your organization’s priorities and resources.</p>
+<p>Software is very good at catching known threats, but when the human element is involved, the best answer is a team of human threat hunters who can offensively catch bad actors in a network.</p>
+<p><b>While some business solutions are as easy as set-and-forget, cybersecurity is an ever-evolving industry that is constantly shifting. With that in mind, check out DOT Security’s <a href="/insights/checklist-cybersecurity-checklist-how-covered-is-your-business">Cybersecurity Checklist: How Covered is Your Business?</a> To get an idea of how strong your cybersecurity posture is currently.</b></p>
+</article></div></section>
+<section class="final-cta"><div class="wrap">
+  <div class="stack" style="gap:16px"><h2>Time to update your defenses?</h2><p class="lede">Connect with a DOT Security expert and find out where you stand.</p></div>
+  <div class="btn-row"><a class="btn btn-primary" href="/contact#form" data-cta="final-talk">Talk to an expert</a><a class="btn btn-ghost" href="/services" data-cta="final-services">See our services</a></div>
+</div></section>
+<aside class="partner-strip" aria-label="Partner program"><div class="wrap">
+  <p><b>MSPs, IT providers and advisors:</b> interested in partnering with DOT?</p>
+  <a class="link-arrow" href="/partners#form" data-cta="strip-partner">Learn more</a>
+</div></aside>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="/" aria-label="DOT Security home"><svg viewBox="0 0 223 43" role="img" aria-label="DOT Security"><path fill="#FFFFFF" fill-rule="evenodd" d="M23.5,6c2.6,0,4.7-0.8,4.7-1.8s-2.1-1.8-4.7-1.8c-2.6,0-4.7,0.8-4.7,1.8S20.9,6,23.5,6L23.5,6z M47,5.8L46.4,12l-22.9,9.7L0.6,12L0,5.8L23.5,0L47,5.8z M45.1,24.6l-21.6,11l-21.6-11l0.6,6.5l21,11.9l21-11.9L45.1,24.6z M45.5,21.4l-22,10.5l-22-10.5l-0.6-6.3l22.6,10.2l22.6-10.2L45.5,21.4z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M93.4,19.9c0-0.8-0.1-1.6-0.4-2.3c-0.3-0.7-0.6-1.3-1.1-1.8c-0.5-0.5-1-0.9-1.7-1.2c-0.7-0.3-1.4-0.4-2.2-0.4s-1.5,0.1-2.2,0.4c-0.7,0.3-1.2,0.7-1.7,1.2c-0.5,0.5-0.9,1.1-1.1,1.8c-0.3,0.7-0.4,1.5-0.4,2.3c0,0.9,0.1,1.6,0.4,2.4c0.3,0.7,0.6,1.3,1.1,1.9c0.5,0.5,1,0.9,1.7,1.2c0.7,0.3,1.4,0.4,2.2,0.4s1.5-0.1,2.2-0.4c0.7-0.3,1.2-0.7,1.7-1.2c0.5-0.5,0.9-1.1,1.1-1.9C93.3,21.6,93.4,20.8,93.4,19.9L93.4,19.9z M98.3,19.9c0,1.5-0.3,2.9-0.8,4.1c-0.5,1.2-1.2,2.3-2.2,3.2c-0.9,0.9-2,1.6-3.3,2.1c-1.3,0.5-2.6,0.7-4.1,0.7c-1.5,0-2.9-0.2-4.1-0.7c-1.3-0.5-2.4-1.2-3.3-2.1c-0.9-0.9-1.6-1.9-2.2-3.2c-0.5-1.2-0.8-2.6-0.8-4.1c0-1.5,0.3-2.9,0.8-4.1c0.5-1.2,1.2-2.3,2.2-3.1c0.9-0.9,2-1.5,3.3-2c1.3-0.5,2.6-0.7,4.1-0.7c1.5,0,2.9,0.2,4.1,0.7c1.3,0.5,2.4,1.1,3.3,2c0.9,0.9,1.6,1.9,2.2,3.1C98,17,98.3,18.4,98.3,19.9L98.3,19.9z M108.6,14.4v15.1h-4.6V14.4h-5.4v-3.9H114v3.9H108.6z M72.4,22.6c-0.3,0.7-0.8,1.3-1.4,1.7c-0.6,0.4-1.3,0.7-2,0.9c-0.8,0.2-1.6,0.3-2.4,0.3h-2.2V14.4h2.3c0.8,0,1.6,0.1,2.3,0.3c0.7,0.2,1.4,0.5,2,0.9c0.6,0.4,1,1,1.4,1.7c0.3,0.7,0.5,1.6,0.5,2.7C72.9,21,72.8,21.9,72.4,22.6L72.4,22.6z M75.7,19.9c0-1.8,0.3-3.4,0.9-4.8c-0.6-1.1-1.3-1.9-2.3-2.6c-1-0.7-2.2-1.2-3.5-1.6c-1.3-0.3-2.6-0.5-4-0.5H60v19h7.1c1.3,0,2.6-0.2,3.9-0.5c1.3-0.4,2.4-0.9,3.4-1.7c0.9-0.7,1.6-1.5,2.2-2.6C76,23.2,75.7,21.6,75.7,19.9L75.7,19.9z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M195.3,11.2c-0.9,0-1.6,0.7-1.6,1.6c0,0.9,0.7,1.6,1.6,1.6s1.6-0.7,1.6-1.6C196.9,11.9,196.1,11.2,195.3,11.2L195.3,11.2z M206.2,29.9c0.6,0,1,0,1.5-0.1l1.4-2.6h-2.2c-1.4,0-2.2-0.9-2.2-2.3v-5.5h3v-2.6h-3V13h-3.1v3.8h-2.4v2.6h2.3V25C201.5,28.2,203.1,29.9,206.2,29.9L206.2,29.9z M124.6,28.9c0.2,0.1,0.4,0.2,0.6,0.2c1.3,0.5,3,0.8,4.7,0.8c4.7,0,7.4-2.2,7.4-5.8c0-1.5-0.4-2.6-1.2-3.5l0,0c-1-1-2.8-1.7-5.5-2c-2.6-0.3-4-0.7-4-2.2c0-1.5,1.4-2.4,3.7-2.4c1.8,0,3.5,0.4,4.8,1.2c0.3,0.2,0.4,0.2,0.6,0.3l1.3-2.9c-0.2-0.2-0.7-0.5-1.3-0.7l0,0c-0.2-0.1-0.4-0.2-0.6-0.2c-1.3-0.5-3-0.8-4.7-0.8c-4.7,0-7.4,2.2-7.4,5.8c0,1.5,0.4,2.6,1.2,3.5c1,1.1,2.8,1.7,5.5,2c2.6,0.3,4,0.7,4,2.2c0,1.5-1.4,2.4-3.7,2.4c-1.8,0-3.5-0.4-4.8-1.2c-0.3-0.2-0.4-0.2-0.6-0.3l-1.3,2.9C123.5,28.3,124,28.6,124.6,28.9L124.6,28.9z M190,19.5c0.2,0,0.3,0,0.5,0l1.4-2.7c-0.4-0.2-1-0.3-1.6-0.3c-1.5,0-2.7,0.5-3.4,1.6l-0.5,0.8v-2h-3.2v12.8h3.2v-5.5C186.4,21,187.5,19.5,190,19.5L190,19.5z M161.9,16.5c-4.2,0-7.1,2.7-7.1,6.7c0,4,2.8,6.7,7.1,6.7c1.7,0,2.9-0.3,3.8-0.8l-1.3-2.4c-0.6,0.3-1.4,0.4-2.2,0.4c-2.6,0-4.3-1.6-4.3-4s1.7-4,4.3-4c0.8,0,1.5,0.1,2.2,0.4l1.3-2.3C164.8,16.8,163.6,16.5,161.9,16.5L161.9,16.5z M150,22.2l-0.1-0.3c-0.3-1.7-1.6-2.7-3.6-2.7c-1.8,0-3.3,1-3.7,2.7l-0.1,0.4H150z M152.7,24.3h-10.1l0.1,0.4c0.6,1.7,2.3,2.6,4.6,2.6c1.2,0,2.4-0.2,3.3-0.6l1.2,2.2c-1.1,0.7-2.8,1.1-4.7,1.1c-4.6,0-7.8-2.7-7.8-6.7c0-3.9,2.8-6.7,6.8-6.7c4,0,6.5,2.3,6.5,6.1V24.3z M172.9,29.9c1.5,0,2.7-0.5,3.6-1.5l0.5-0.6v1.8h3.2V16.8h-3.2v6.8c0,2.2-1.1,3.5-3.1,3.5c-1.8,0-2.8-1.2-2.8-3.2v-7.2h-3.2v7.6C167.9,27.9,169.7,29.9,172.9,29.9L172.9,29.9z M219.8,16.8l-3.1,8.8h-0.5l-3.2-8.8h-3.4l5.1,12.7l-2.4,5.5h3.2l7.5-18.2H219.8z M193.7,29.6h3.2V16.8h-3.2V29.6z"/></svg></a>
+        <p>Managed cybersecurity built around outcomes: a 24/7 US-based SOC, hands-on testing, vCISO leadership and compliance management.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="/services#assessment">Assessment &amp; Validation Services</a></li><li><a href="/services#onboarding">Onboarding &amp; Implementation</a></li><li><a href="/services#soc">Security Operations Center Services</a></li><li><a href="/services#offensive">Offensive Security Services</a></li><li><a href="/services#advisory">Consulting &amp; Advisory</a></li><li><a href="/services#compliance">Compliance Services</a></li><li><a href="/services#ir">Incident Response Services</a></li><li><a href="/services">All services</a></li></ul></div>
+      
+      <div><h4>Company</h4><ul><li><a href="/soc">Our SOC</a></li><li><a href="/why-dot">Why DOT</a></li><li><a href="/insights">Insights</a></li><li><a href="/partners#form">Partners</a></li><li><a href="/contact#form">Talk to an expert</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>13753 W Boulton Blvd<br>Mettawa, IL 60045</li><li>833.920.1467</li><li>info@DOTSecurity.com</li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 DOT Security. All rights reserved. SOC 2 Type 2 attested.</span><span><a href="/privacy-policy">Privacy Policy</a> · <a href="#" class="cky-banner-element">Cookie settings</a> · <a href="/terms-of-use">Terms of Use</a></span></div>
+  </div>
+</footer>
+<script src="/site.js"></script>
+<script src="/fx.js"></script>
+</body>
+</html>

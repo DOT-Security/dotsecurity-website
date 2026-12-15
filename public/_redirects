@@ -1,0 +1,22 @@
+# Legacy URL redirects: /old-path /new-path [301|302|410]
+# Static rules first (limit 2,000), then dynamic splat/placeholder rules (limit 100). First match wins.
+# Source rows: migration/legacy-urls.csv (SETUP.md step 5). www -> apex is handled by the zone, not here.
+
+# Example: remove once the real map is built
+# /cybersecurity-services/endpoint-protection  /services/endpoint-detection-response  301
+
+# --- legacy URLs (generated from migration/legacy-urls.csv until cutover; edit by hand after)
+/careers /why-dot 301
+/risk-assessment /services/risk-audit 301
+/risk-assessment-contact /contact 301
+/insights/cybersecurity-glossary /insights 301
+/insights/introduction-to-cybersecurity /insights 301
+/cybersecurity-services /services 301
+/cybersecurity-services/backup-disaster-recovery /services 301
+/cybersecurity-services/compliance-services /services/compliance-services-cmmc 301
+/cybersecurity-services/cybersecurity-consulting /services/vciso 301
+/cybersecurity-services/edge-security /services 301
+/cybersecurity-services/endpoint-protection /services/managed-xdr 301
+/cybersecurity-services/identity-access-management /services 301
+/cybersecurity-services/network-security-monitoring /services/network-detection-response 301
+/cybersecurity-services/secure-data-protection /services 301
