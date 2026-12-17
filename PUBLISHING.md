@@ -2,7 +2,7 @@
 
 1. **Make your change on a branch.** You never edit the live site directly.
 2. **Open a pull request (PR).** Within about 2 minutes, Cloudflare comments a **private preview link** on it. Sign in with your DOT Microsoft account to view it (outside reviewers get a one-time code by email).
-3. **Get approval** from Cory or Jeff on the PR.
+3. **Get approval** from Cory, Jeff Leder or Jeff Richards on the PR.
 4. **Merge.** The change is live in about a minute.
 
 Nothing goes live without an approved PR, and every change can be undone.
@@ -29,7 +29,7 @@ Old links live on in Google, ads, and emails. Add a line to `public/_redirects`:
 
 Claude does this for you if you tell it the page moved.
 
-## Ask Jeff first if your change…
+## Ask Jeff Leder first if your change…
 
 - adds a tracking pixel, analytics tag, chat widget, video embed, or anything else from another company
 - adds or changes a form
@@ -39,12 +39,12 @@ These need a privacy review. The automated check blocks most of them anyway, and
 
 ## Undoing a mistake
 
-Open the merged PR on GitHub → **Revert** → approve and merge the new PR. Or ask Jeff, who can roll back in seconds.
+Open the merged PR on GitHub → **Revert** → approve and merge the new PR. Or ask Jeff Leder, who can roll back in seconds.
 
 ## Who to ask
 
 | Question | Person |
 |---|---|
 | What should the page say? Can it go live? | Cory |
-| Preview link broken, site down, check failed | Jeff |
-| Form submissions not arriving | Jeff (HubSpot embed today; Halo later) |
+| Preview link broken, site down, check failed | Jeff Leder |
+| Form submissions not arriving | Jeff Leder (HubSpot embed today; Halo later) |
