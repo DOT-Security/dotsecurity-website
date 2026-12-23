@@ -124,12 +124,16 @@
   /* 1c) Proof stats roll like an odometer when they scroll into view */
   document.querySelectorAll('.proof b').forEach(function(b){
     b.querySelectorAll('[data-count]').forEach(function(sp){ sp.replaceWith(document.createTextNode(sp.textContent)); });
-    var txt = b.textContent, html = '', k = 0;
-    for(var i = 0; i < txt.length; i++){ var ch = txt[i];
-      if(/[0-9]/.test(ch)){ var col = ''; for(var n = 0; n <= 9; n++) col += '<span>' + n + '</span>'; for(n = 0; n <= +ch; n++) col += '<span>' + n + '</span>';
-        html += '<span class="odo" style="--d:' + (k++ * 90) + 'ms;--to:' + (10 + +ch) + '" aria-hidden="true"><span class="odo-s">' + col + '</span></span>'; }
-      else html += '<span aria-hidden="true">' + (ch === '<' ? '&lt;' : ch === ' ' ? '&nbsp;' : ch) + '</span>'; }
-    b.setAttribute('aria-label', txt); b.innerHTML = html; b.classList.add('odo-wrap');
+    var txt = b.textContent, k = 0;
+    function span(parent, text){ var s = document.createElement('span'); if(text != null) s.textContent = text; parent.appendChild(s); return s; }
+    b.textContent = '';
+    for(var i = 0; i < txt.length; i++){ var ch = txt[i], cell = span(b);
+      cell.setAttribute('aria-hidden', 'true');
+      if(/[0-9]/.test(ch)){ cell.className = 'odo'; cell.style.setProperty('--d', (k++ * 90) + 'ms'); cell.style.setProperty('--to', 10 + +ch);
+        var col = span(cell); col.className = 'odo-s';
+        for(var n = 0; n <= 10 + +ch; n++) span(col, n % 10); }
+      else cell.textContent = ch === ' ' ? '\u00a0' : ch; }
+    b.setAttribute('aria-label', txt); b.classList.add('odo-wrap');
   });
   var proof = document.querySelector('.proof');
   if(proof){ if(hasIO && !reduce){ var rollT = 0;

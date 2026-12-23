@@ -206,12 +206,14 @@ if(band){
   band.querySelectorAll('.aws-stat').forEach(function(s,i){s.style.setProperty('--k',i)});
   var k=0;
   band.querySelectorAll('[data-tick]').forEach(function(b){
-    var t=b.getAttribute('data-tick'),out='';
-    for(var i=0;i<t.length;i++){var c=t[i];
-      if(/[0-9]/.test(c)){var col='';for(var r=0;r<2;r++)for(var n=0;n<=9;n++)col+='<span>'+n+'</span>';for(n=0;n<=+c;n++)col+='<span>'+n+'</span>';
-        out+='<span class="aws-d" style="--d:'+(k++*110)+'ms;--to:'+(20+ +c)+'" aria-hidden="true"><span class="aws-r">'+col+'</span></span>';}
-      else out+='<span class="aws-ch" aria-hidden="true">'+(c==='<'?'&lt;':c)+'</span>';}
-    var u=b.querySelector('.aws-u'); b.setAttribute('aria-label',t+(u?' '+u.textContent:'')); b.innerHTML=out+(u?u.outerHTML:'');
+    var t=b.getAttribute('data-tick'),u=b.querySelector('.aws-u');
+    function span(parent,cls,text){var s=document.createElement('span');if(cls)s.className=cls;if(text!=null)s.textContent=text;parent.appendChild(s);return s}
+    b.setAttribute('aria-label',t+(u?' '+u.textContent:'')); b.textContent='';
+    for(var i=0;i<t.length;i++){var c=t[i],digit=/[0-9]/.test(c),cell=span(b,digit?'aws-d':'aws-ch',digit?null:c);
+      cell.setAttribute('aria-hidden','true');
+      if(digit){cell.style.setProperty('--d',(k++*110)+'ms');cell.style.setProperty('--to',20+ +c);
+        var col=span(cell,'aws-r');for(var n=0;n<=20+ +c;n++)span(col,'',n%10);}}
+    if(u)b.appendChild(u);
   });
   function play(){band.classList.remove('on');void band.offsetWidth;band.classList.add('on')}
   if(reduce||!('IntersectionObserver' in window)){band.classList.add('on')}
